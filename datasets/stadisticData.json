@@ -1,0 +1,805 @@
+{
+  "descripcion": "Este archivo JSON contiene una muestra de 100 registros de datos estadísticos para ser utilizados en una prueba técnica. Los atributos 'nombreDato', 'valor' y 'fecha' son los recomendados para el ordenamiento en la tabla.",
+  "datos": [
+    {
+      "id": "STAT001",
+      "nombreDato": "Visitas al Sitio Web",
+      "categoria": "Tráfico",
+      "valor": 1500,
+      "unidad": "visitas",
+      "fecha": "2024-01-01T10:00:00Z"
+    },
+    {
+      "id": "STAT002",
+      "nombreDato": "Usuarios Registrados",
+      "categoria": "Usuarios",
+      "valor": 250,
+      "unidad": "usuarios",
+      "fecha": "2024-01-02T11:30:00Z"
+    },
+    {
+      "id": "STAT003",
+      "nombreDato": "Ventas Totales",
+      "categoria": "Finanzas",
+      "valor": 7500.50,
+      "unidad": "USD",
+      "fecha": "2024-01-03T14:15:00Z"
+    },
+    {
+      "id": "STAT004",
+      "nombreDato": "Artículos Publicados",
+      "categoria": "Contenido",
+      "valor": 12,
+      "unidad": "artículos",
+      "fecha": "2024-01-04T09:00:00Z"
+    },
+    {
+      "id": "STAT005",
+      "nombreDato": "Errores del Sistema",
+      "categoria": "Operación",
+      "valor": 3,
+      "unidad": "errores",
+      "fecha": "2024-01-05T16:45:00Z"
+    },
+    {
+      "id": "STAT006",
+      "nombreDato": "Tiempo Promedio en Página",
+      "categoria": "Tráfico",
+      "valor": 3.2,
+      "unidad": "minutos",
+      "fecha": "2024-01-06T10:20:00Z"
+    },
+    {
+      "id": "STAT007",
+      "nombreDato": "Nuevos Suscriptores",
+      "categoria": "Marketing",
+      "valor": 80,
+      "unidad": "suscriptores",
+      "fecha": "2024-01-07T12:00:00Z"
+    },
+    {
+      "id": "STAT008",
+      "nombreDato": "Transacciones Fallidas",
+      "categoria": "Finanzas",
+      "valor": 1,
+      "unidad": "transacciones",
+      "fecha": "2024-01-08T15:00:00Z"
+    },
+    {
+      "id": "STAT009",
+      "nombreDato": "Descargas de la App",
+      "categoria": "Productos",
+      "valor": 450,
+      "unidad": "descargas",
+      "fecha": "2024-01-09T08:30:00Z"
+    },
+    {
+      "id": "STAT010",
+      "nombreDato": "Comentarios Nuevos",
+      "categoria": "Interacción",
+      "valor": 25,
+      "unidad": "comentarios",
+      "fecha": "2024-01-10T13:00:00Z"
+    },
+    {
+      "id": "STAT011",
+      "nombreDato": "Visitas al Sitio Web",
+      "categoria": "Tráfico",
+      "valor": 1650,
+      "unidad": "visitas",
+      "fecha": "2024-01-11T10:00:00Z"
+    },
+    {
+      "id": "STAT012",
+      "nombreDato": "Usuarios Registrados",
+      "categoria": "Usuarios",
+      "valor": 270,
+      "unidad": "usuarios",
+      "fecha": "2024-01-12T11:30:00Z"
+    },
+    {
+      "id": "STAT013",
+      "nombreDato": "Ventas Totales",
+    "categoria": "Finanzas",
+    "valor": 8200.75,
+    "unidad": "USD",
+    "fecha": "2024-01-13T14:15:00Z"
+  },
+  {
+    "id": "STAT014",
+    "nombreDato": "Artículos Publicados",
+    "categoria": "Contenido",
+    "valor": 15,
+    "unidad": "artículos",
+    "fecha": "2024-01-14T09:00:00Z"
+  },
+  {
+    "id": "STAT015",
+    "nombreDato": "Errores del Sistema",
+    "categoria": "Operación",
+    "valor": 2,
+    "unidad": "errores",
+    "fecha": "2024-01-15T16:45:00Z"
+  },
+  {
+    "id": "STAT016",
+    "nombreDato": "Tiempo Promedio en Página",
+    "categoria": "Tráfico",
+    "valor": 3.5,
+    "unidad": "minutos",
+    "fecha": "2024-01-16T10:20:00Z"
+  },
+  {
+    "id": "STAT017",
+    "nombreDato": "Nuevos Suscriptores",
+    "categoria": "Marketing",
+    "valor": 95,
+    "unidad": "suscriptores",
+    "fecha": "2024-01-17T12:00:00Z"
+  },
+  {
+    "id": "STAT018",
+    "nombreDato": "Transacciones Fallidas",
+    "categoria": "Finanzas",
+    "valor": 0,
+    "unidad": "transacciones",
+    "fecha": "2024-01-18T15:00:00Z"
+  },
+  {
+    "id": "STAT019",
+    "nombreDato": "Descargas de la App",
+    "categoria": "Productos",
+    "valor": 500,
+    "unidad": "descargas",
+    "fecha": "2024-01-19T08:30:00Z"
+  },
+  {
+    "id": "STAT020",
+    "nombreDato": "Comentarios Nuevos",
+    "categoria": "Interacción",
+    "valor": 30,
+    "unidad": "comentarios",
+    "fecha": "2024-01-20T13:00:00Z"
+  },
+  {
+    "id": "STAT021",
+    "nombreDato": "Visitas al Sitio Web",
+    "categoria": "Tráfico",
+    "valor": 1700,
+    "unidad": "visitas",
+    "fecha": "2024-01-21T10:00:00Z"
+  },
+  {
+    "id": "STAT022",
+    "nombreDato": "Usuarios Registrados",
+    "categoria": "Usuarios",
+    "valor": 280,
+    "unidad": "usuarios",
+    "fecha": "2024-01-22T11:30:00Z"
+  },
+  {
+    "id": "STAT023",
+    "nombreDato": "Ventas Totales",
+    "categoria": "Finanzas",
+    "valor": 8500.25,
+    "unidad": "USD",
+    "fecha": "2024-01-23T14:15:00Z"
+  },
+  {
+    "id": "STAT024",
+    "nombreDato": "Artículos Publicados",
+    "categoria": "Contenido",
+    "valor": 18,
+    "unidad": "artículos",
+    "fecha": "2024-01-24T09:00:00Z"
+  },
+  {
+    "id": "STAT025",
+    "nombreDato": "Errores del Sistema",
+    "categoria": "Operación",
+    "valor": 4,
+    "unidad": "errores",
+    "fecha": "2024-01-25T16:45:00Z"
+  },
+  {
+    "id": "STAT026",
+    "nombreDato": "Tiempo Promedio en Página",
+    "categoria": "Tráfico",
+    "valor": 3.0,
+    "unidad": "minutos",
+    "fecha": "2024-01-26T10:20:00Z"
+  },
+  {
+    "id": "STAT027",
+    "nombreDato": "Nuevos Suscriptores",
+    "categoria": "Marketing",
+    "valor": 70,
+    "unidad": "suscriptores",
+    "fecha": "2024-01-27T12:00:00Z"
+  },
+  {
+    "id": "STAT028",
+    "nombreDato": "Transacciones Fallidas",
+    "categoria": "Finanzas",
+    "valor": 2,
+    "unidad": "transacciones",
+    "fecha": "2024-01-28T15:00:00Z"
+  },
+  {
+    "id": "STAT029",
+    "nombreDato": "Descargas de la App",
+    "categoria": "Productos",
+    "valor": 480,
+    "unidad": "descargas",
+    "fecha": "2024-01-29T08:30:00Z"
+  },
+  {
+    "id": "STAT030",
+    "nombreDato": "Comentarios Nuevos",
+    "categoria": "Interacción",
+    "valor": 20,
+    "unidad": "comentarios",
+    "fecha": "2024-01-30T13:00:00Z"
+  },
+  {
+    "id": "STAT031",
+    "nombreDato": "Visitas al Sitio Web",
+    "categoria": "Tráfico",
+    "valor": 1800,
+    "unidad": "visitas",
+    "fecha": "2024-02-01T10:00:00Z"
+  },
+  {
+    "id": "STAT032",
+    "nombreDato": "Usuarios Registrados",
+    "categoria": "Usuarios",
+    "valor": 290,
+    "unidad": "usuarios",
+    "fecha": "2024-02-02T11:30:00Z"
+  },
+  {
+    "id": "STAT033",
+    "nombreDato": "Ventas Totales",
+    "categoria": "Finanzas",
+    "valor": 9000.00,
+    "unidad": "USD",
+    "fecha": "2024-02-03T14:15:00Z"
+  },
+  {
+    "id": "STAT034",
+    "nombreDato": "Artículos Publicados",
+    "categoria": "Contenido",
+    "valor": 20,
+    "unidad": "artículos",
+    "fecha": "2024-02-04T09:00:00Z"
+  },
+  {
+    "id": "STAT035",
+    "nombreDato": "Errores del Sistema",
+    "categoria": "Operación",
+    "valor": 1,
+    "unidad": "errores",
+    "fecha": "2024-02-05T16:45:00Z"
+  },
+  {
+    "id": "STAT036",
+    "nombreDato": "Tiempo Promedio en Página",
+    "categoria": "Tráfico",
+    "valor": 3.8,
+    "unidad": "minutos",
+    "fecha": "2024-02-06T10:20:00Z"
+  },
+  {
+    "id": "STAT037",
+    "nombreDato": "Nuevos Suscriptores",
+    "categoria": "Marketing",
+    "valor": 100,
+    "unidad": "suscriptores",
+    "fecha": "2024-02-07T12:00:00Z"
+  },
+  {
+    "id": "STAT038",
+    "nombreDato": "Transacciones Fallidas",
+    "categoria": "Finanzas",
+    "valor": 0,
+    "unidad": "transacciones",
+    "fecha": "2024-02-08T15:00:00Z"
+  },
+  {
+    "id": "STAT039",
+    "nombreDato": "Descargas de la App",
+    "categoria": "Productos",
+    "valor": 550,
+    "unidad": "descargas",
+    "fecha": "2024-02-09T08:30:00Z"
+  },
+  {
+    "id": "STAT040",
+    "nombreDato": "Comentarios Nuevos",
+    "categoria": "Interacción",
+    "valor": 35,
+    "unidad": "comentarios",
+    "fecha": "2024-02-10T13:00:00Z"
+  },
+  {
+    "id": "STAT041",
+    "nombreDato": "Visitas al Sitio Web",
+    "categoria": "Tráfico",
+    "valor": 1900,
+    "unidad": "visitas",
+    "fecha": "2024-02-11T10:00:00Z"
+  },
+  {
+    "id": "STAT042",
+    "nombreDato": "Usuarios Registrados",
+    "categoria": "Usuarios",
+    "valor": 300,
+    "unidad": "usuarios",
+    "fecha": "2024-02-12T11:30:00Z"
+  },
+  {
+    "id": "STAT043",
+    "nombreDato": "Ventas Totales",
+    "categoria": "Finanzas",
+    "valor": 9500.00,
+    "unidad": "USD",
+    "fecha": "2024-02-13T14:15:00Z"
+  },
+  {
+    "id": "STAT044",
+    "nombreDato": "Artículos Publicados",
+    "categoria": "Contenido",
+    "valor": 22,
+    "unidad": "artículos",
+    "fecha": "2024-02-14T09:00:00Z"
+  },
+  {
+    "id": "STAT045",
+    "nombreDato": "Errores del Sistema",
+    "categoria": "Operación",
+    "valor": 0,
+    "unidad": "errores",
+    "fecha": "2024-02-15T16:45:00Z"
+  },
+  {
+    "id": "STAT046",
+    "nombreDato": "Tiempo Promedio en Página",
+    "categoria": "Tráfico",
+    "valor": 4.0,
+    "unidad": "minutos",
+    "fecha": "2024-02-16T10:20:00Z"
+  },
+  {
+    "id": "STAT047",
+    "nombreDato": "Nuevos Suscriptores",
+    "categoria": "Marketing",
+    "valor": 110,
+    "unidad": "suscriptores",
+    "fecha": "2024-02-17T12:00:00Z"
+  },
+  {
+    "id": "STAT048",
+    "nombreDato": "Transacciones Fallidas",
+    "categoria": "Finanzas",
+    "valor": 0,
+    "unidad": "transacciones",
+    "fecha": "2024-02-18T15:00:00Z"
+  },
+  {
+    "id": "STAT049",
+    "nombreDato": "Descargas de la App",
+    "categoria": "Productos",
+    "valor": 600,
+    "unidad": "descargas",
+    "fecha": "2024-02-19T08:30:00Z"
+  },
+  {
+    "id": "STAT050",
+    "nombreDato": "Comentarios Nuevos",
+    "categoria": "Interacción",
+    "valor": 40,
+    "unidad": "comentarios",
+    "fecha": "2024-02-20T13:00:00Z"
+  },
+  {
+    "id": "STAT051",
+    "nombreDato": "Visitas al Sitio Web",
+    "categoria": "Tráfico",
+    "valor": 2000,
+    "unidad": "visitas",
+    "fecha": "2024-02-21T10:00:00Z"
+  },
+  {
+    "id": "STAT052",
+    "nombreDato": "Usuarios Registrados",
+    "categoria": "Usuarios",
+    "valor": 310,
+    "unidad": "usuarios",
+    "fecha": "2024-02-22T11:30:00Z"
+  },
+  {
+    "id": "STAT053",
+    "nombreDato": "Ventas Totales",
+    "categoria": "Finanzas",
+    "valor": 10000.00,
+    "unidad": "USD",
+    "fecha": "2024-02-23T14:15:00Z"
+  },
+  {
+    "id": "STAT054",
+    "nombreDato": "Artículos Publicados",
+    "categoria": "Contenido",
+    "valor": 25,
+    "unidad": "artículos",
+    "fecha": "2024-02-24T09:00:00Z"
+  },
+  {
+    "id": "STAT055",
+    "nombreDato": "Errores del Sistema",
+    "categoria": "Operación",
+    "valor": 1,
+    "unidad": "errores",
+    "fecha": "2024-02-25T16:45:00Z"
+  },
+  {
+    "id": "STAT056",
+    "nombreDato": "Tiempo Promedio en Página",
+    "categoria": "Tráfico",
+    "valor": 4.2,
+    "unidad": "minutos",
+    "fecha": "2024-02-26T10:20:00Z"
+  },
+  {
+    "id": "STAT057",
+    "nombreDato": "Nuevos Suscriptores",
+    "categoria": "Marketing",
+    "valor": 120,
+    "unidad": "suscriptores",
+    "fecha": "2024-02-27T12:00:00Z"
+  },
+  {
+    "id": "STAT058",
+    "nombreDato": "Transacciones Fallidas",
+    "categoria": "Finanzas",
+    "valor": 1,
+    "unidad": "transacciones",
+    "fecha": "2024-02-28T15:00:00Z"
+  },
+  {
+    "id": "STAT059",
+    "nombreDato": "Descargas de la App",
+    "categoria": "Productos",
+    "valor": 650,
+    "unidad": "descargas",
+    "fecha": "2024-03-01T08:30:00Z"
+  },
+  {
+    "id": "STAT060",
+    "nombreDato": "Comentarios Nuevos",
+    "categoria": "Interacción",
+    "valor": 45,
+    "unidad": "comentarios",
+    "fecha": "2024-03-02T13:00:00Z"
+  },
+  {
+    "id": "STAT061",
+    "nombreDato": "Visitas al Sitio Web",
+    "categoria": "Tráfico",
+    "valor": 2100,
+    "unidad": "visitas",
+    "fecha": "2024-03-03T10:00:00Z"
+  },
+  {
+    "id": "STAT062",
+    "nombreDato": "Usuarios Registrados",
+    "categoria": "Usuarios",
+    "valor": 320,
+    "unidad": "usuarios",
+    "fecha": "2024-03-04T11:30:00Z"
+  },
+  {
+    "id": "STAT063",
+    "nombreDato": "Ventas Totales",
+    "categoria": "Finanzas",
+    "valor": 10500.00,
+    "unidad": "USD",
+    "fecha": "2024-03-05T14:15:00Z"
+  },
+  {
+    "id": "STAT064",
+    "nombreDato": "Artículos Publicados",
+    "categoria": "Contenido",
+    "valor": 28,
+    "unidad": "artículos",
+    "fecha": "2024-03-06T09:00:00Z"
+  },
+  {
+    "id": "STAT065",
+    "nombreDato": "Errores del Sistema",
+    "categoria": "Operación",
+    "valor": 2,
+    "unidad": "errores",
+    "fecha": "2024-03-07T16:45:00Z"
+  },
+  {
+    "id": "STAT066",
+    "nombreDato": "Tiempo Promedio en Página",
+    "categoria": "Tráfico",
+    "valor": 4.5,
+    "unidad": "minutos",
+    "fecha": "2024-03-08T10:20:00Z"
+  },
+  {
+    "id": "STAT067",
+    "nombreDato": "Nuevos Suscriptores",
+    "categoria": "Marketing",
+    "valor": 130,
+    "unidad": "suscriptores",
+    "fecha": "2024-03-09T12:00:00Z"
+  },
+  {
+    "id": "STAT068",
+    "nombreDato": "Transacciones Fallidas",
+    "categoria": "Finanzas",
+    "valor": 0,
+    "unidad": "transacciones",
+    "fecha": "2024-03-10T15:00:00Z"
+  },
+  {
+    "id": "STAT069",
+    "nombreDato": "Descargas de la App",
+    "categoria": "Productos",
+    "valor": 700,
+    "unidad": "descargas",
+    "fecha": "2024-03-11T08:30:00Z"
+  },
+  {
+    "id": "STAT070",
+    "nombreDato": "Comentarios Nuevos",
+    "categoria": "Interacción",
+    "valor": 50,
+    "unidad": "comentarios",
+    "fecha": "2024-03-12T13:00:00Z"
+  },
+  {
+    "id": "STAT071",
+    "nombreDato": "Visitas al Sitio Web",
+    "categoria": "Tráfico",
+    "valor": 2200,
+    "unidad": "visitas",
+    "fecha": "2024-03-13T10:00:00Z"
+  },
+  {
+    "id": "STAT072",
+    "nombreDato": "Usuarios Registrados",
+    "categoria": "Usuarios",
+    "valor": 330,
+    "unidad": "usuarios",
+    "fecha": "2024-03-14T11:30:00Z"
+  },
+  {
+    "id": "STAT073",
+    "nombreDato": "Ventas Totales",
+    "categoria": "Finanzas",
+    "valor": 11000.00,
+    "unidad": "USD",
+    "fecha": "2024-03-15T14:15:00Z"
+  },
+  {
+    "id": "STAT074",
+    "nombreDato": "Artículos Publicados",
+    "categoria": "Contenido",
+    "valor": 30,
+    "unidad": "artículos",
+    "fecha": "2024-03-16T09:00:00Z"
+  },
+  {
+    "id": "STAT075",
+    "nombreDato": "Errores del Sistema",
+    "categoria": "Operación",
+    "valor": 0,
+    "unidad": "errores",
+    "fecha": "2024-03-17T16:45:00Z"
+  },
+  {
+    "id": "STAT076",
+    "nombreDato": "Tiempo Promedio en Página",
+    "categoria": "Tráfico",
+    "valor": 4.8,
+    "unidad": "minutos",
+    "fecha": "2024-03-18T10:20:00Z"
+  },
+  {
+    "id": "STAT077",
+    "nombreDato": "Nuevos Suscriptores",
+    "categoria": "Marketing",
+    "valor": 140,
+    "unidad": "suscriptores",
+    "fecha": "2024-03-19T12:00:00Z"
+  },
+  {
+    "id": "STAT078",
+    "nombreDato": "Transacciones Fallidas",
+    "categoria": "Finanzas",
+    "valor": 0,
+    "unidad": "transacciones",
+    "fecha": "2024-03-20T15:00:00Z"
+  },
+  {
+    "id": "STAT079",
+    "nombreDato": "Descargas de la App",
+    "categoria": "Productos",
+    "valor": 750,
+    "unidad": "descargas",
+    "fecha": "2024-03-21T08:30:00Z"
+  },
+  {
+    "id": "STAT080",
+    "nombreDato": "Comentarios Nuevos",
+    "categoria": "Interacción",
+    "valor": 55,
+    "unidad": "comentarios",
+    "fecha": "2024-03-22T13:00:00Z"
+  },
+  {
+    "id": "STAT081",
+    "nombreDato": "Visitas al Sitio Web",
+    "categoria": "Tráfico",
+    "valor": 2300,
+    "unidad": "visitas",
+    "fecha": "2024-03-23T10:00:00Z"
+  },
+  {
+    "id": "STAT082",
+    "nombreDato": "Usuarios Registrados",
+    "categoria": "Usuarios",
+    "valor": 340,
+    "unidad": "usuarios",
+    "fecha": "2024-03-24T11:30:00Z"
+  },
+  {
+    "id": "STAT083",
+    "nombreDato": "Ventas Totales",
+    "categoria": "Finanzas",
+    "valor": 11500.00,
+    "unidad": "USD",
+    "fecha": "2024-03-25T14:15:00Z"
+  },
+  {
+    "id": "STAT084",
+    "nombreDato": "Artículos Publicados",
+    "categoria": "Contenido",
+    "valor": 32,
+    "unidad": "artículos",
+    "fecha": "2024-03-26T09:00:00Z"
+  },
+  {
+    "id": "STAT085",
+    "nombreDato": "Errores del Sistema",
+    "categoria": "Operación",
+    "valor": 1,
+    "unidad": "errores",
+    "fecha": "2024-03-27T16:45:00Z"
+  },
+  {
+    "id": "STAT086",
+    "nombreDato": "Tiempo Promedio en Página",
+    "categoria": "Tráfico",
+    "valor": 5.0,
+    "unidad": "minutos",
+    "fecha": "2024-03-28T10:20:00Z"
+  },
+  {
+    "id": "STAT087",
+    "nombreDato": "Nuevos Suscriptores",
+    "categoria": "Marketing",
+    "valor": 150,
+    "unidad": "suscriptores",
+    "fecha": "2024-03-29T12:00:00Z"
+  },
+  {
+    "id": "STAT088",
+    "nombreDato": "Transacciones Fallidas",
+    "categoria": "Finanzas",
+    "valor": 0,
+    "unidad": "transacciones",
+    "fecha": "2024-03-30T15:00:00Z"
+  },
+  {
+    "id": "STAT089",
+    "nombreDato": "Descargas de la App",
+    "categoria": "Productos",
+    "valor": 800,
+    "unidad": "descargas",
+    "fecha": "2024-03-31T08:30:00Z"
+  },
+  {
+    "id": "STAT090",
+    "nombreDato": "Comentarios Nuevos",
+    "categoria": "Interacción",
+    "valor": 60,
+    "unidad": "comentarios",
+    "fecha": "2024-04-01T13:00:00Z"
+  },
+  {
+    "id": "STAT091",
+    "nombreDato": "Visitas al Sitio Web",
+    "categoria": "Tráfico",
+    "valor": 2400,
+    "unidad": "visitas",
+    "fecha": "2024-04-02T10:00:00Z"
+  },
+  {
+    "id": "STAT092",
+    "nombreDato": "Usuarios Registrados",
+    "categoria": "Usuarios",
+    "valor": 350,
+    "unidad": "usuarios",
+    "fecha": "2024-04-03T11:30:00Z"
+  },
+  {
+    "id": "STAT093",
+    "nombreDato": "Ventas Totales",
+    "categoria": "Finanzas",
+    "valor": 12000.00,
+    "unidad": "USD",
+    "fecha": "2024-04-04T14:15:00Z"
+  },
+  {
+    "id": "STAT094",
+    "nombreDato": "Artículos Publicados",
+    "categoria": "Contenido",
+    "valor": 35,
+    "unidad": "artículos",
+    "fecha": "2024-04-05T09:00:00Z"
+  },
+  {
+    "id": "STAT095",
+    "nombreDato": "Errores del Sistema",
+    "categoria": "Operación",
+    "valor": 0,
+    "unidad": "errores",
+    "fecha": "2024-04-06T16:45:00Z"
+  },
+  {
+    "id": "STAT096",
+    "nombreDato": "Tiempo Promedio en Página",
+    "categoria": "Tráfico",
+    "valor": 5.2,
+    "unidad": "minutos",
+    "fecha": "2024-04-07T10:20:00Z"
+  },
+  {
+    "id": "STAT097",
+    "nombreDato": "Nuevos Suscriptores",
+    "categoria": "Marketing",
+    "valor": 160,
+    "unidad": "suscriptores",
+    "fecha": "2024-04-08T12:00:00Z"
+  },
+  {
+    "id": "STAT098",
+    "nombreDato": "Transacciones Fallidas",
+    "categoria": "Finanzas",
+    "valor": 0,
+    "unidad": "transacciones",
+    "fecha": "2024-04-09T15:00:00Z"
+  },
+  {
+    "id": "STAT099",
+    "nombreDato": "Descargas de la App",
+    "categoria": "Productos",
+    "valor": 850,
+    "unidad": "descargas",
+    "fecha": "2024-04-10T08:30:00Z"
+  },
+  {
+    "id": "STAT100",
+    "nombreDato": "Comentarios Nuevos",
+    "categoria": "Interacción",
+    "valor": 65,
+    "unidad": "comentarios",
+    "fecha": "2024-04-11T13:00:00Z"
+  }
+  ]
+}
