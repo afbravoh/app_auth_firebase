@@ -12,7 +12,6 @@ export function SortHeader({ label, active, order, onClick }: Props) {
   return (
     <button
       className='inline-flex items-center gap-1 hover:underline'
-      aria-sort={aria as any}
       onClick={onClick}
     >
       {label}

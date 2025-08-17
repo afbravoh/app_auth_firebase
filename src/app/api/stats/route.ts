@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { querySchema } from '@/modules/stats/dto';
 import { compare } from '@/modules/stats/sort';
-import { StatsData } from '@/modules/stats/types';
+import { Stat, StatsData } from '@/modules/stats/types';
 import { promises as fs } from 'fs';
 import path from 'path';
 
@@ -27,11 +27,11 @@ export async function GET(req: Request) {
     const { page, pageSize, sortBy, sortOrder } = parsed.data;
     const data = await loadData();
 
-    const sorted = data.datos.slice().sort((a, b) => {
-      const av =
-        sortBy === 'fecha' ? new Date(a.fecha).getTime() : (a as any)[sortBy];
-      const bv =
-        sortBy === 'fecha' ? new Date(b.fecha).getTime() : (b as any)[sortBy];
+    const sorted = data.datos.slice().sort((a: Stat, b: Stat) => {
+      const av: number | string | Date =
+        sortBy === 'fecha' ? new Date(a.fecha).getTime() : a[sortBy];
+      const bv: number | string | Date =
+        sortBy === 'fecha' ? new Date(b.fecha).getTime() : b[sortBy];
       return compare(av, bv, sortOrder);
     });
 
@@ -47,7 +47,8 @@ export async function GET(req: Request) {
       sortBy,
       sortOrder
     });
-  } catch (err) {
+  } catch (err: unknown) {
+    console.log(err);
     return NextResponse.json({ error: 'Server error' }, { status: 500 });
   }
 }

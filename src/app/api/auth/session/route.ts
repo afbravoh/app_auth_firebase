@@ -25,7 +25,8 @@ export async function POST(req: Request) {
       path: '/'
     });
     return res;
-  } catch (err) {
+  } catch (err: unknown) {
+    console.log(err);
     return NextResponse.json(
       { error: 'Unable to create session' },
       { status: 401 }

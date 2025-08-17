@@ -67,9 +67,11 @@ export const useStatsStore = create<StatsState>((set, get) => ({
         loading: false,
         error: null
       });
-    } catch (e: any) {
-      if (e?.name === 'AbortError') return;
-      set({ loading: false, error: e?.message ?? 'Error fetching data' });
+    } catch (e: unknown) {
+      if (e instanceof Error) {
+        if (e?.name === 'AbortError') return;
+        set({ loading: false, error: e?.message ?? 'Error fetching data' });
+      }
     }
   }
 }));

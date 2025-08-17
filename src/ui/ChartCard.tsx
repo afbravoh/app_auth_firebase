@@ -17,17 +17,19 @@ import { useMemo } from 'react';
 
 type Variant = 'line' | 'bar' | 'area';
 
-type ChartCardProps<T extends Record<string, any> = any> = {
+type ChartCardProps<
+  T extends Record<string, unknown> = Record<string, unknown>
+> = {
   title: string;
   data: T[];
-  xKey: keyof T | string;
-  yKey: keyof T | string;
+  xKey: keyof T;
+  yKey: keyof T;
   variant?: Variant;
   height?: number;
   grid?: boolean;
 };
 
-export default function ChartCard<T extends Record<string, any>>({
+export default function ChartCard<T extends Record<string, unknown>>({
   title,
   data,
   xKey,

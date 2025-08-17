@@ -4,7 +4,7 @@ export type Stat = {
   fecha: string;
 };
 
-export type SortBy = 'nombreDato' | 'valor' | 'fecha';
+export type SortBy = keyof Stat;
 export type SortOrder = 'asc' | 'desc';
 
 export type StatsData = {

@@ -4,12 +4,43 @@ import { useState, useTransition } from 'react';
 import { auth, googleProvider } from '@/modules/auth/client';
 import { signInWithPopup, signOut } from 'firebase/auth';
 import { useRouter } from 'next/navigation';
+import { FirebaseError } from '@firebase/util';
 
 export default function LoginPage() {
   const router = useRouter();
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [isPending, startTransition] = useTransition();
+
+  const AUTH_ERROR_MESSAGES: Record<string, string> = {
+    'auth/popup-blocked': 'Popup blocked by the browser.',
+    'auth/popup-closed-by-user': 'Popup closed before completing sign-in.',
+    'auth/network-request-failed': 'Network error during sign-in.',
+    'auth/unauthorized-domain': 'Unauthorized domain for this Firebase project.'
+  };
+
+  const isFirebaseError = (e: unknown): e is FirebaseError => {
+    return (
+      !!e &&
+      typeof e === 'object' &&
+      'code' in e &&
+      typeof (e as Record<string, unknown>).code === 'string'
+    );
+  };
+
+  const toErrorMessage = (e: unknown): string => {
+    if (isFirebaseError(e)) {
+      return (
+        AUTH_ERROR_MESSAGES[e.code] ?? e.message ?? 'Authentication error.'
+      );
+    }
+    if (e instanceof Error) return e.message;
+    try {
+      return JSON.stringify(e);
+    } catch {
+      return 'Unexpected error during sign-in.';
+    }
+  };
 
   const handleGoogle = async () => {
     setError(null);
@@ -26,15 +57,8 @@ export default function LoginPage() {
 
       if (!res.ok) throw new Error('Failed to create session');
       startTransition(() => router.push('/protected/dashboard'));
-    } catch (err: any) {
-      // Popup blocked or user cancelled are common
-      const msg =
-        err?.code === 'auth/popup-blocked'
-          ? 'Popup blocked by the browser.'
-          : err?.code === 'auth/popup-closed-by-user'
-            ? 'Popup closed before completing sign-in.'
-            : (err?.message ?? 'Unexpected error during sign-in.');
-      setError(msg);
+    } catch (err: unknown) {
+      setError(toErrorMessage(err));
     } finally {
       setLoading(false);
     }
