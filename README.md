@@ -1,71 +1,148 @@
-# Prueba Técnica: Aplicación Fullstack con Next.js
+# Full Stack Developer Test – Dashboard App
 
-## Objetivo del Reto
+This project is a **Full Stack web application** built as part of a coding assessment.  
+It implements **authentication with Google SSO**, **protected routes**, a **dashboard with charts and tables**, and follows **clean architecture & atomic UI design**.
 
-El objetivo de esta prueba técnica es evaluar tus habilidades en el desarrollo de aplicaciones web fullstack, utilizando Next.js como framework principal. Deberás construir una aplicación que demuestre tu dominio de React, hooks, CSS, y la integración con servicios externos.
+---
 
-## Requisitos de la Aplicación
+## 🚀 Tech Stack
 
-La aplicación a desarrollar debe cumplir con las siguientes funcionalidades:
+- **[Next.js 14 (App Router)](https://nextjs.org/)** – React framework with SSR/SSG support
+- **[Tailwind CSS](https://tailwindcss.com/)** – Utility-first styling
+- **[Firebase Authentication](https://firebase.google.com/docs/auth)** – Google SSO and session cookies
+- **[Firebase Admin SDK](https://firebase.google.com/docs/admin/setup)** – Secure session verification on the server
+- **[Zustand](https://github.com/pmndrs/zustand)** – Lightweight global state management
+- **[Recharts](https://recharts.org/)** – Declarative charts
+- **TypeScript** – Strongly typed components and modules
+- **Atomic UI Components** – Reusable and accessible UI primitives under `/ui`
 
-1.  **Arquitectura Fullstack con Next.js:**
-    * La aplicación debe ser desarrollada utilizando Next.js, aprovechando sus capacidades tanto en el frontend como en el backend (si se decide implementar una API REST).
+---
 
-2.  **Página de Autenticación (Login):**
-    * La aplicación debe presentar una página de login.
-    * La autenticación de usuarios debe realizarse utilizando un servicio de **Single Sign-On (SSO)**. Se recomienda encarecidamente el uso de **Firebase Authentication** por su facilidad de integración y robustez, pero eres libre de elegir otro servicio SSO si lo prefieres (ej. Auth0, Google OAuth).
-    * Tras una autenticación exitosa, el usuario debe ser redirigido al dashboard principal.
+## 📂 Project Structure
 
-3.  **Dashboard con Gráficos Estadísticos:**
-    * Una vez autenticado, el usuario debe acceder a un dashboard.
-    * Este dashboard debe mostrar **gráficos estadísticos**. La elección del tipo de gráfico (barras, torta, líneas, etc.) queda a tu criterio, siempre y cuando representen datos de manera clara.
-    * Los datos para las gráficas pueden ser simulados o, preferentemente, obtenidos de una fuente de datos (ver punto 4 y sección de "Aspectos Adicionales").
+```
+src/
+ ├─ app/
+ │   ├─ (public)/login       → Public route (login page)
+ │   ├─ (protected)/dashboard → Protected dashboard pages
+ │   ├─ api/auth/session     → API routes for login/logout
+ │   ├─ layout.tsx           → Root layout
+ │   └─ page.tsx             → Redirects `/` → `/login`
+ │
+ ├─ modules/
+ │   └─ auth/                → Firebase client & admin setup
+ │
+ ├─ stores/                  → Zustand global stores
+ ├─ ui/                      → Atomic UI components (Button, Input, Table, Charts…)
+ └─ styles/                  → Tailwind global styles
+```
 
-4.  **Tabla de Datos Estadísticos Paginada:**
-    * Debajo o junto a los gráficos, debe presentarse una tabla que liste los datos estadísticos utilizados para generar las gráficas.
-    * **Crucial:** Los datos de la tabla deben ser **paginados desde el servicio de origen**. Esto implica que la API o el servicio de datos debe devolver un subconjunto de datos por cada solicitud de página.
-    * Puedes utilizar el archivo de ejemplo `statisticalData.json` (incluido en este repositorio) como la fuente de datos para la tabla y las gráficas.
-    * La tabla debe mostrar la información de manera clara y organizada.
+---
 
-5.  **Ordenamiento de Registros en la Tabla:**
-    * La tabla debe permitir el ordenamiento de los registros por al menos una columna.
-    * **Columnas Ordenables Sugeridas (basadas en `statisticalData.json`):**
-        * `nombreDato` (ordenamiento alfabético A-Z / Z-A)
-        * `valor` (ordenamiento numérico ascendente / descendente)
-        * `fecha` (ordenamiento cronológico ascendente / descendente)
-    * Define claramente en tu `README.md` qué columnas son ordenables y cuáles no, y justifica tu elección si es necesario.
+## 🔑 Features
 
-6.  **Estilado y Dominio de Tecnologías Base:**
-    * **Frameworks CSS:** Se permite el uso de frameworks CSS como Tailwind CSS o similares para agilizar el desarrollo de estilos.
-    * **Valoración:** Se valorará positivamente el menor uso posible de frameworks de componentes prediseñados (ej. Material-UI, Ant Design). Esto tiene como objetivo permitirnos observar tu dominio en la creación de interfaces directamente con **HTML, React, Hooks, manejo de Eventos y CSS** puro. Demostrar tu capacidad para construir componentes desde cero es fundamental.
+- 🔒 **Secure Authentication**
+    - Google Sign-In via Firebase Auth
+    - Server-verified session cookies
+    - Middleware for route protection (`/dashboard`)
 
-7.  **Interfaz Gráfica y Diseño Responsive:**
-    * La interfaz gráfica es de **libre imaginación y creatividad**. Diseña una experiencia de usuario agradable y funcional.
-    * La aplicación debe ser **totalmente responsive**, adaptándose correctamente a diferentes tamaños de pantalla (móvil, tablet, escritorio).
+- 📊 **Dashboard**
+    - Responsive charts (line, bar, area) using Recharts
+    - Paginated and sortable table with Zustand state management
+    - Atomic UI primitives for buttons, inputs, selects, etc.
 
-8.  **Buenas Prácticas y Componentización:**
-    * Se valorará el uso de **buenas prácticas de desarrollo**, tales como:
-        * **Componentización:** Descomposición de la interfaz en componentes reutilizables y bien definidos.
-        * Organización de código: Estructura de directorios clara y lógica.
-        * Nomenclatura coherente.
-        * Manejo de estados eficiente (uso adecuado de React Hooks).
-        * Manejo de errores.
-        * Separación de responsabilidades.
-        * Documentación interna del código (comentarios).
+- 🧩 **Clean Architecture**
+    - Separation of concerns (`modules`, `stores`, `ui`)
+    - Server/Client component boundaries respected
+    - Accessibility-friendly UI (aria labels, focus rings, semantic HTML)
 
-## Aspectos Adicionales (Valorados Positivamente, No Limitativos)
+---
 
-* **API REST Propia:** Si el desarrollador decide implementar una **API REST propia** (utilizando las capacidades de API Routes de Next.js o un backend separado) para proveer los datos estadísticos y gestionar la paginación y ordenamiento, será valorado muy positivamente. Esto demuestra un conocimiento más profundo del desarrollo fullstack. Si no se implementa una API propia, los datos pueden ser simulados en el cliente o consumidos de un servicio público, siempre y cuando se respete el requisito de paginación desde el origen.
+## ⚙️ Prerequisites
 
-## Entregables
+- **Node.js v21.6.0**
+- **npm v10.2.4**
 
-El entregable de esta prueba técnica consiste en:
+You’ll also need a Firebase project with **Google Authentication** enabled.
 
-1.  **Pull Request (PR):** Deberás realizar un Pull Request a este mismo repositorio (el que contiene el enunciado del reto) con tu solución. Asegúrate de que tu PR contenga el código completo de la aplicación.
-2.  **`README.md`:** Un archivo `README.md` ubicado en la raíz de tu proyecto, que contenga la siguiente información:
-    * **Descripción de la Solución Propuesta:** Un resumen de cómo abordaste el reto, las decisiones de diseño, las tecnologías utilizadas y cualquier consideración relevante.
-    * **Instrucciones de Ejecución:** Pasos claros y concisos para levantar y ejecutar tu aplicación localmente. Incluye cualquier dependencia o configuración necesaria.
-    * **Justificación de Elecciones:** Si tomaste decisiones particulares sobre bibliotecas, patrones o estructuras, explica brevemente el porqué.
-    * **Columnas Ordenables:** Detalla qué columnas de la tabla son ordenables y por qué.
-3.  **Docker Hub (Valorado Positivamente, No Limitativo):**
-    * Se valorará positivamente si compartes un repositorio en Docker Hub con la imagen compilada de tu aplicación. Esto permitirá que la aplicación pueda ser fácilmente desplegada y probada mediante un `docker pull` y `docker run`. Incluye las instrucciones para esto en tu `README.md`.
+---
+
+## 🛠️ Setup Instructions
+
+1. **Clone the repository**
+   ```bash
+   git clone <your-repo-url>
+   cd <repo-folder>
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Configure Firebase**
+    - Create a Firebase project: https://console.firebase.google.com
+    - Enable **Google Sign-In** under Authentication → Sign-in Methods.
+    - Get your **Firebase Client SDK config** (API Key, Auth Domain, etc.).
+    - Generate a **Service Account Key (JSON)** for Firebase Admin.
+
+   Create a `.env.local` file in the root:
+
+   ```env
+   NEXT_PUBLIC_FIREBASE_API_KEY=your_api_key
+   NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=your_project.firebaseapp.com
+   NEXT_PUBLIC_FIREBASE_PROJECT_ID=your_project_id
+   NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=your_bucket
+   NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
+   NEXT_PUBLIC_FIREBASE_APP_ID=your_app_id
+
+   FIREBASE_PROJECT_ID=your_project_id
+   FIREBASE_CLIENT_EMAIL=your_service_account_email
+   FIREBASE_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\nXXXX\n-----END PRIVATE KEY-----\n"
+   ```
+
+   ⚠️ Make sure `FIREBASE_PRIVATE_KEY` keeps `\n` line breaks.
+
+4. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+
+   App will be available at:  
+   👉 http://localhost:3000
+
+---
+
+## 🧪 Running the App
+
+- Visit `/login` → Sign in with Google
+- Authenticated users will be redirected to `/dashboard`
+- `/dashboard` is fully protected (checked via middleware and Firebase Admin)
+- Click **Logout** in the header to clear session and return to `/login`
+
+---
+
+## 📦 Build for Production
+
+```bash
+npm run build
+npm run start
+```
+
+---
+
+## ✅ Good Practices in this Project
+
+- 🔐 **Secure session cookies** (httpOnly, sameSite, secure)
+- 🧩 **Atomic UI** for reusability and scalability
+- 📚 **Zustand store** for predictable global state
+- 🧑‍🦽 **Accessibility**: focus states, aria attributes, semantic HTML
+- ♻️ **Server-side session validation** with Firebase Admin
+- 🌐 **Middleware** ensures no protected route is accessible without auth
+
+---
+
+## 👨‍💻 Andres Felipe Bravo Hernandez
+
+Developed as part of a **Full Stack Developer technical assessment**.  
+Clean, secure, and production-ready by design.
